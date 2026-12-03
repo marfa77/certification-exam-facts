@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Professional Certification Exam Facts (PTCB, CFA, FRM, FINRA Series, NBRC)"
+version: 1.0.0
+date-released: 2026-12-03
+authors:
+  - name: UniPrep2Go
+    website: https://uniprep2go.study
+license: CC-BY-4.0
+repository-code: https://github.com/marfa77/certification-exam-facts
+keywords: ["CFA", "FRM", "FINRA", "PTCB"]
